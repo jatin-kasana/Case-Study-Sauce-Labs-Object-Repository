@@ -1,0 +1,9 @@
+ChromeDriver = .\\ChromeBrowserJars\\chromedriver.exe
+FirefoxDriver = .\\EdgeBrowserJars\\msedgedriver.exe
+EdgeDriver = .\\FirefoxBrowserJars\\geckodriver.exe
+
+baseUrl= https://www.saucedemo.com/
+Uname= user-name
+Psd = password
+SignIn=//input[@id='login-button']
+ExcelSheet=.\\TestData\\TestData2.xlsx
